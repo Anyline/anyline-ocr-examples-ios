@@ -2,7 +2,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// Request-body gzip compression for reporting/scan-event uploads (MSDK-1505).
+/// Request-body gzip compression for reporting/scan-event uploads.
 ///
 /// Anyline Core signals intent by setting `Content-Encoding: gzip` on the upload
 /// request; the actual compression happens on the platform because the body crosses

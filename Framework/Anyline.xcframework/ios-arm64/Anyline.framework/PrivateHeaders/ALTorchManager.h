@@ -7,7 +7,7 @@
 /// Notified when the SDK's *logical* torch/flash state changes (on/off), independent of whether a
 /// physical capture device is present. This lets a custom (no-device) frame source react to flash
 /// decisions the same way the device torch would be toggled — e.g. a replay provider gating slides
-/// on flash state (MSDK-1523 frame-source seam).
+/// on flash state.
 @protocol ALTorchManagerDelegate <NSObject>
 
 - (void)torchManager:(ALTorchManager *)torchManager didUpdateTorchOn:(BOOL)torchOn;

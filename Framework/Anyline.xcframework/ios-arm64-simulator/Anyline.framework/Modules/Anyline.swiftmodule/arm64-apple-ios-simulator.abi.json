@@ -1,0 +1,1504 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "Anyline",
+    "printedName": "Anyline",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Anyline"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ALUIFeedbackLogLevel",
+        "printedName": "ALUIFeedbackLogLevel",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "debug",
+            "printedName": "debug",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Anyline.ALUIFeedbackLogLevel.Type) -> Anyline.ALUIFeedbackLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogLevel",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel",
+                    "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLogLevel",
+                        "printedName": "Anyline.ALUIFeedbackLogLevel",
+                        "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel@ALUIFeedbackLogLevelDebug",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO5debugyA2CmF",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "info",
+            "printedName": "info",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Anyline.ALUIFeedbackLogLevel.Type) -> Anyline.ALUIFeedbackLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogLevel",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel",
+                    "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLogLevel",
+                        "printedName": "Anyline.ALUIFeedbackLogLevel",
+                        "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel@ALUIFeedbackLogLevelInfo",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO4infoyA2CmF",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "warn",
+            "printedName": "warn",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Anyline.ALUIFeedbackLogLevel.Type) -> Anyline.ALUIFeedbackLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogLevel",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel",
+                    "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLogLevel",
+                        "printedName": "Anyline.ALUIFeedbackLogLevel",
+                        "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel@ALUIFeedbackLogLevelWarn",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO4warnyA2CmF",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Anyline.ALUIFeedbackLogLevel.Type) -> Anyline.ALUIFeedbackLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogLevel",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel",
+                    "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLogLevel",
+                        "printedName": "Anyline.ALUIFeedbackLogLevel",
+                        "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel@ALUIFeedbackLogLevelError",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO5erroryA2CmF",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 3
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Anyline.ALUIFeedbackLogLevel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogLevel",
+                    "printedName": "Anyline.ALUIFeedbackLogLevel",
+                    "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Anyline20ALUIFeedbackLogLevelO8rawValueACSgSi_tcfc",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO8rawValueACSgSi_tcfc",
+            "moduleName": "Anyline",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Anyline20ALUIFeedbackLogLevelO8rawValueSivp",
+            "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO8rawValueSivp",
+            "moduleName": "Anyline",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Anyline20ALUIFeedbackLogLevelO8rawValueSivg",
+                "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO8rawValueSivg",
+                "moduleName": "Anyline",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel",
+        "mangledName": "$s7Anyline20ALUIFeedbackLogLevelO",
+        "moduleName": "Anyline",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ALUIFeedbackLoggerDelegate",
+        "printedName": "ALUIFeedbackLoggerDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "loggedUIFeedbackMessage",
+            "printedName": "loggedUIFeedbackMessage(_:level:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ALUIFeedbackLogLevel",
+                "printedName": "Anyline.ALUIFeedbackLogLevel",
+                "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@Anyline@objc(pl)ALUIFeedbackLoggerDelegate(im)loggedUIFeedbackMessage:level:",
+            "mangledName": "$s7Anyline26ALUIFeedbackLoggerDelegateP23loggedUIFeedbackMessage_5levelySS_AA0B8LogLevelOtF",
+            "moduleName": "Anyline",
+            "genericSig": "<τ_0_0 where τ_0_0 : Anyline.ALUIFeedbackLoggerDelegate>",
+            "sugared_genericSig": "<Self where Self : Anyline.ALUIFeedbackLoggerDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@Anyline@objc(pl)ALUIFeedbackLoggerDelegate",
+        "mangledName": "$s7Anyline26ALUIFeedbackLoggerDelegateP",
+        "moduleName": "Anyline",
+        "genericSig": "<τ_0_0 : ObjectiveC.NSObjectProtocol>",
+        "sugared_genericSig": "<Self : ObjectiveC.NSObjectProtocol>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ALUIFeedbackLogger",
+        "printedName": "ALUIFeedbackLogger",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sharedInstance",
+            "printedName": "sharedInstance",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ALUIFeedbackLogger",
+                "printedName": "Anyline.ALUIFeedbackLogger",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(cpy)sharedInstance",
+            "mangledName": "$s7Anyline18ALUIFeedbackLoggerC14sharedInstanceACvpZ",
+            "moduleName": "Anyline",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLogger",
+                    "printedName": "Anyline.ALUIFeedbackLogger",
+                    "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(cm)sharedInstance",
+                "mangledName": "$s7Anyline18ALUIFeedbackLoggerC14sharedInstanceACvgZ",
+                "moduleName": "Anyline",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Anyline.ALUIFeedbackLoggerDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ALUIFeedbackLoggerDelegate",
+                    "printedName": "any Anyline.ALUIFeedbackLoggerDelegate",
+                    "usr": "c:@M@Anyline@objc(pl)ALUIFeedbackLoggerDelegate"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(py)delegate",
+            "mangledName": "$s7Anyline18ALUIFeedbackLoggerC8delegateAA0bC8Delegate_pSgvp",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any Anyline.ALUIFeedbackLoggerDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLoggerDelegate",
+                        "printedName": "any Anyline.ALUIFeedbackLoggerDelegate",
+                        "usr": "c:@M@Anyline@objc(pl)ALUIFeedbackLoggerDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(im)delegate",
+                "mangledName": "$s7Anyline18ALUIFeedbackLoggerC8delegateAA0bC8Delegate_pSgvg",
+                "moduleName": "Anyline",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any Anyline.ALUIFeedbackLoggerDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ALUIFeedbackLoggerDelegate",
+                        "printedName": "any Anyline.ALUIFeedbackLoggerDelegate",
+                        "usr": "c:@M@Anyline@objc(pl)ALUIFeedbackLoggerDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(im)setDelegate:",
+                "mangledName": "$s7Anyline18ALUIFeedbackLoggerC8delegateAA0bC8Delegate_pSgvs",
+                "moduleName": "Anyline",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Anyline18ALUIFeedbackLoggerC8delegateAA0bC8Delegate_pSgvM",
+                "mangledName": "$s7Anyline18ALUIFeedbackLoggerC8delegateAA0bC8Delegate_pSgvM",
+                "moduleName": "Anyline",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "log",
+            "printedName": "log(_:level:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ALUIFeedbackLogLevel",
+                "printedName": "Anyline.ALUIFeedbackLogLevel",
+                "usr": "c:@M@Anyline@E@ALUIFeedbackLogLevel"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(im)log:level:",
+            "mangledName": "$s7Anyline18ALUIFeedbackLoggerC3log_5levelySS_AA0B8LogLevelOtF",
+            "moduleName": "Anyline",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(py)description",
+            "mangledName": "$s7Anyline18ALUIFeedbackLoggerC11descriptionSSvp",
+            "moduleName": "Anyline",
+            "overriding": true,
+            "objc_name": "description",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(im)description",
+                "mangledName": "$s7Anyline18ALUIFeedbackLoggerC11descriptionSSvg",
+                "moduleName": "Anyline",
+                "overriding": true,
+                "objc_name": "description",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ALUIFeedbackLogger",
+                "printedName": "Anyline.ALUIFeedbackLogger",
+                "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger(im)init",
+            "mangledName": "$s7Anyline18ALUIFeedbackLoggerCACycfc",
+            "moduleName": "Anyline",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@Anyline@objc(cs)ALUIFeedbackLogger",
+        "mangledName": "$s7Anyline18ALUIFeedbackLoggerC",
+        "moduleName": "Anyline",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Anyline"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "String",
+        "printedName": "String",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "toJSONObject",
+            "printedName": "toJSONObject()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:SS7AnylineE12toJSONObjectSDys11AnyHashableVypGyKF",
+            "mangledName": "$sSS7AnylineE12toJSONObjectSDys11AnyHashableVypGyKF",
+            "moduleName": "Anyline",
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "asJSONObject",
+            "printedName": "asJSONObject()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:SS7AnylineE12asJSONObjectSDys11AnyHashableVypGSgyF",
+            "mangledName": "$sSS7AnylineE12asJSONObjectSDys11AnyHashableVypGSgyF",
+            "moduleName": "Anyline",
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:SS",
+        "mangledName": "$sSS",
+        "moduleName": "Swift",
+        "declAttributes": [
+          "EagerMove",
+          "Frozen"
+        ],
+        "isExternal": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Transferable",
+            "printedName": "Transferable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Representation",
+                "printedName": "Representation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BidirectionalCollection",
+            "printedName": "BidirectionalCollection",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Character",
+                    "printedName": "Swift.Character",
+                    "usr": "s:SJ"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Index",
+                "printedName": "Index",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Index",
+                    "printedName": "Swift.String.Index",
+                    "usr": "s:SS5IndexV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "SubSequence",
+                "printedName": "SubSequence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Substring",
+                    "printedName": "Swift.Substring",
+                    "usr": "s:Ss"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Indices",
+                "printedName": "Indices",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DefaultIndices",
+                    "printedName": "Swift.DefaultIndices<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SI"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SK",
+            "mangledName": "$sSK"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodingKeyRepresentable",
+            "printedName": "CodingKeyRepresentable",
+            "usr": "s:s22CodingKeyRepresentableP",
+            "mangledName": "$ss22CodingKeyRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Collection",
+            "printedName": "Collection",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Character",
+                    "printedName": "Swift.Character",
+                    "usr": "s:SJ"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Index",
+                "printedName": "Index",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Index",
+                    "printedName": "Swift.String.Index",
+                    "usr": "s:SS5IndexV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Iterator",
+                    "printedName": "Swift.String.Iterator",
+                    "usr": "s:SS8IteratorV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "SubSequence",
+                "printedName": "SubSequence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Substring",
+                    "printedName": "Swift.Substring",
+                    "usr": "s:Ss"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Indices",
+                "printedName": "Indices",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DefaultIndices",
+                    "printedName": "Swift.DefaultIndices<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SI"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sl",
+            "mangledName": "$sSl"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Comparable",
+            "printedName": "Comparable",
+            "usr": "s:SL",
+            "mangledName": "$sSL"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomReflectable",
+            "printedName": "CustomReflectable",
+            "usr": "s:s17CustomReflectableP",
+            "mangledName": "$ss17CustomReflectableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "printedName": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ExtendedGraphemeClusterLiteralType",
+                "printedName": "ExtendedGraphemeClusterLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s43ExpressibleByExtendedGraphemeClusterLiteralP",
+            "mangledName": "$ss43ExpressibleByExtendedGraphemeClusterLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringInterpolation",
+            "printedName": "ExpressibleByStringInterpolation",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringInterpolation",
+                "printedName": "StringInterpolation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DefaultStringInterpolation",
+                    "printedName": "Swift.DefaultStringInterpolation",
+                    "usr": "s:s26DefaultStringInterpolationV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s32ExpressibleByStringInterpolationP",
+            "mangledName": "$ss32ExpressibleByStringInterpolationP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringLiteral",
+            "printedName": "ExpressibleByStringLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringLiteralType",
+                "printedName": "StringLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s26ExpressibleByStringLiteralP",
+            "mangledName": "$ss26ExpressibleByStringLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByUnicodeScalarLiteral",
+            "printedName": "ExpressibleByUnicodeScalarLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UnicodeScalarLiteralType",
+                "printedName": "UnicodeScalarLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s33ExpressibleByUnicodeScalarLiteralP",
+            "mangledName": "$ss33ExpressibleByUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LosslessStringConvertible",
+            "printedName": "LosslessStringConvertible",
+            "usr": "s:s25LosslessStringConvertibleP",
+            "mangledName": "$ss25LosslessStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "MirrorPath",
+            "printedName": "MirrorPath",
+            "usr": "s:s10MirrorPathP",
+            "mangledName": "$ss10MirrorPathP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RangeReplaceableCollection",
+            "printedName": "RangeReplaceableCollection",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "SubSequence",
+                "printedName": "SubSequence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Substring",
+                    "printedName": "Swift.Substring",
+                    "usr": "s:Ss"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sm",
+            "mangledName": "$sSm"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Character",
+                    "printedName": "Swift.Character",
+                    "usr": "s:SJ"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Iterator",
+                    "printedName": "Swift.String.Iterator",
+                    "usr": "s:SS8IteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          },
+          {
+            "kind": "Conformance",
+            "name": "StringProtocol",
+            "printedName": "StringProtocol",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UTF8View",
+                "printedName": "UTF8View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTF8View",
+                    "printedName": "Swift.String.UTF8View",
+                    "usr": "s:SS8UTF8ViewV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "UTF16View",
+                "printedName": "UTF16View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTF16View",
+                    "printedName": "Swift.String.UTF16View",
+                    "usr": "s:SS9UTF16ViewV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "UnicodeScalarView",
+                "printedName": "UnicodeScalarView",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UnicodeScalarView",
+                    "printedName": "Swift.String.UnicodeScalarView",
+                    "usr": "s:SS17UnicodeScalarViewV"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "SubSequence",
+                "printedName": "SubSequence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Substring",
+                    "printedName": "Swift.Substring",
+                    "usr": "s:Ss"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sy",
+            "mangledName": "$sSy"
+          },
+          {
+            "kind": "Conformance",
+            "name": "TextOutputStream",
+            "printedName": "TextOutputStream",
+            "usr": "s:s16TextOutputStreamP",
+            "mangledName": "$ss16TextOutputStreamP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "TextOutputStreamable",
+            "printedName": "TextOutputStreamable",
+            "usr": "s:s20TextOutputStreamableP",
+            "mangledName": "$ss20TextOutputStreamableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_CustomPlaygroundQuickLookable",
+            "printedName": "_CustomPlaygroundQuickLookable",
+            "usr": "s:s30_CustomPlaygroundQuickLookableP",
+            "mangledName": "$ss30_CustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
+            "printedName": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
+            "usr": "s:s51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP",
+            "mangledName": "$ss51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByBuiltinStringLiteral",
+            "printedName": "_ExpressibleByBuiltinStringLiteral",
+            "usr": "s:s34_ExpressibleByBuiltinStringLiteralP",
+            "mangledName": "$ss34_ExpressibleByBuiltinStringLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByBuiltinUnicodeScalarLiteral",
+            "printedName": "_ExpressibleByBuiltinUnicodeScalarLiteral",
+            "usr": "s:s41_ExpressibleByBuiltinUnicodeScalarLiteralP",
+            "mangledName": "$ss41_ExpressibleByBuiltinUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_HasContiguousBytes",
+            "printedName": "_HasContiguousBytes",
+            "usr": "s:s19_HasContiguousBytesP",
+            "mangledName": "$ss19_HasContiguousBytesP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ObjectiveCBridgeable",
+            "printedName": "_ObjectiveCBridgeable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_ObjectiveCType",
+                "printedName": "_ObjectiveCType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSString",
+                    "printedName": "Foundation.NSString",
+                    "usr": "c:objc(cs)NSString"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s21_ObjectiveCBridgeableP",
+            "mangledName": "$ss21_ObjectiveCBridgeableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 99,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 113,
+      "length": 4,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 127,
+      "length": 5,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1401,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1631,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2035,
+      "length": 12,
+      "value": "\"UIFeedback\""
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3125,
+      "length": 61,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3155,
+      "length": 1,
+      "value": "\" [\""
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3176,
+      "length": 1,
+      "value": "\"] \""
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3185,
+      "length": 23,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3207,
+      "length": 3,
+      "value": "\";\""
+    }
+  ]
+}

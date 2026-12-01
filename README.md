@@ -35,21 +35,11 @@ git lfs install
 
 If you prefer downloading a package, use the provided `zip` package on the [Releases page](https://github.com/Anyline/anyline-ocr-examples-ios/releases). Please note that Github's "Download ZIP" button does not work for projects with `git-lfs`.
 
-### 1. With Cocoapods
+### 1. Add the Anyline SDK to Your Project
 
-Simply add `pod 'Anyline'` to your Podfile and run `pod install` or `pod update`. (Please make sure you are on the latest version of CocoaPods.)
+You can add the Anyline SDK to your project with Swift Package Manager or a local copy. Swift Package Manager is the recommended method.
 
-You’re all done and can jump to point 3 (Set Linker Flags).
-
-#### 1.1 Or via local copy of the Anyline.xcframework & AnylineResources.bundle
-
-Simply drag & drop Anyline.xcframework & AnylineResources.bundle into your project tree. 
-![Add Framework](/images/AddFramework.jpg)
-
-In the import screen select Copy items if needed and Create groups and add the files to your target.
-![Copy Framework](/images/CopyFramework.jpg)
-
-#### 1.2 Or via Swift Package Manager (SwiftPM)
+#### 1.1 With Swift Package Manager (SwiftPM)
 
 Starting with version 40, we are officially supporting Swift Package Manager (Xcode 11 or later required).
 
@@ -59,11 +49,19 @@ If you are a framework author relying on Anyline SDK as a dependency, edit your 
 
 ```
 dependencies: [
-    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", .upToNextMajor(from: "40.0.0"))
+    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", .upToNextMajor(from: "57.0.0"))
 ]
 ```
 
 Please make sure that the URL is https://github.com/Anyline/anyline-ocr-spm-module.git, instead of https://github.com/Anyline/anyline-ocr-examples-ios.git.
+
+#### 1.2 Or via local copy of the Anyline.xcframework & AnylineResources.bundle
+
+Simply drag & drop Anyline.xcframework & AnylineResources.bundle into your project tree. 
+![Add Framework](/images/AddFramework.jpg)
+
+In the import screen select Copy items if needed and Create groups and add the files to your target.
+![Copy Framework](/images/CopyFramework.jpg)
 
 
 ### 2. Link and embed Anyline.xcframework

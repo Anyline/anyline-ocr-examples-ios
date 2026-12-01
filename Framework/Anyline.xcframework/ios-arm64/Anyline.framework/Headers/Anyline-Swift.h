@@ -384,8 +384,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) ALUIFeedback
 + (ALUIFeedbackLogger * _Nonnull)sharedInstance SWIFT_WARN_UNUSED_RESULT;
 /// Weakly held. Reads and writes are synchronized so the host may set or
 /// clear the delegate from any thread (e.g. on the main thread during
-/// ScanView teardown) while <code>log()</code> reads it from scan worker threads
-/// (MSDK-1524). NOTE: <code>loggedUIFeedbackMessage</code> may be invoked concurrently
+/// ScanView teardown) while <code>log()</code> reads it from scan worker threads.
+/// NOTE: <code>loggedUIFeedbackMessage</code> may be invoked concurrently
 /// from multiple threads, so delegate implementations must be thread-safe.
 @property (nonatomic, strong) id <ALUIFeedbackLoggerDelegate> _Nullable delegate;
 - (void)log:(NSString * _Nonnull)message level:(enum ALUIFeedbackLogLevel)level;

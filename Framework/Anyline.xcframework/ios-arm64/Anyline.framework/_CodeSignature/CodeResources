@@ -62,7 +62,7 @@
 		</data>
 		<key>Headers/ALImage.h</key>
 		<data>
-		TVqzXDwWmimBOasbkY1LXVvCnno=
+		kT7eqSH8lhiTACuHbbEbUKIahJ0=
 		</data>
 		<key>Headers/ALInitParams+Extras.h</key>
 		<data>
@@ -186,7 +186,7 @@
 		</data>
 		<key>Headers/Anyline-Swift.h</key>
 		<data>
-		M3WnugT0KvU+qhBbBMVaj3y/YU8=
+		25BsEHvaAprkYnfVDHwOtOk19ek=
 		</data>
 		<key>Headers/Anyline.h</key>
 		<data>
@@ -198,27 +198,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dS9D68DQhrG7cn1r/0S9MKopUBI=
+		j6d+WQqDcH3LQLfUsb5hWB8H/vw=
 		</data>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		wVxHpQNquUrl8lJ6U3RJdmeLIqw=
+		wka6jvxifLKFz0h3I38LSY6SmTk=
 		</data>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		vpE9ehAY229Y1oSRi3i7xgvkXgw=
+		4Kkg3NuhToW+beO7bJXFTQdzDIc=
 		</data>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		U15xf6c0M7mM/hHNfsszIKs2yAw=
+		Dozzudxy3wHJJxChcnz4ns56m4k=
 		</data>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		vpE9ehAY229Y1oSRi3i7xgvkXgw=
+		4Kkg3NuhToW+beO7bJXFTQdzDIc=
 		</data>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		LIJ342MsDMfiYXQ/IlzL5jmzdp4=
+		DLZUI9+eB3Fob3ki7vl2mU6gN6o=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -350,7 +350,7 @@
 		</data>
 		<key>PrivateHeaders/ALRequestCompression.h</key>
 		<data>
-		FaO9pkVglJz9YY4Ay4oa8XZMJnE=
+		IAkwSiqzUvkoaJuQzu8TsYRhgHk=
 		</data>
 		<key>PrivateHeaders/ALScanFeedback.h</key>
 		<data>
@@ -402,7 +402,7 @@
 		</data>
 		<key>PrivateHeaders/ALTorchManager.h</key>
 		<data>
-		6ttekht+seQN6/YMyZMIoIRtzU4=
+		ByjRFHIjT+EuqsMXBop5oEeAw+o=
 		</data>
 		<key>PrivateHeaders/ALTranslationHelper.h</key>
 		<data>
@@ -597,7 +597,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dmrO6SpXnxhMG1IVSbSXuwpV0ruZsrYFgHW1wYUZmk0=
+			lefYFAxXpJkVMApPBKeD7tOsL4RCtG83/R5PMbC4bd4=
 			</data>
 		</dict>
 		<key>Headers/ALInitParams+Extras.h</key>
@@ -814,7 +814,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RdXSpMe1RCt/iiaqOwuKj/pMOYEePE1oVv82Fq2zbms=
+			rQR6CjKEAXKZPU7wzszQkkXG9FzcJ6g7BgZLg3KrU0o=
 			</data>
 		</dict>
 		<key>Headers/Anyline.h</key>
@@ -835,35 +835,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XT5AzXGPSjdqJABp0WB64qa1fDDKjAnfyFeHIVEg/KM=
+			vOLCKo3kKI9evgw+LHszLUzYI3vYhDsswpg9/7/p29I=
 			</data>
 		</dict>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jN82xIvzbljJrx40Hr/mgK7S9p8ysDlBajhoqkc1pH4=
+			qtkK+UinrFXRXsd6t8DEr0EBD4HZCq06eytVLlKFiP8=
 			</data>
 		</dict>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yrVhwvJxP7PWn0PvcvRGLGIJBqzLlrNr9oV2Mugoy80=
+			yIehC3Rtp9dPi8FlRI+8AwgKCAya3cT6ozGJ0S/qFzI=
 			</data>
 		</dict>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jN82xIvzbljJrx40Hr/mgK7S9p8ysDlBajhoqkc1pH4=
+			qtkK+UinrFXRXsd6t8DEr0EBD4HZCq06eytVLlKFiP8=
 			</data>
 		</dict>
 		<key>Modules/Anyline.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NT1MbXHTTpj+0L3eVeFPy2JYZIwd/zOpQbnoApGyphY=
+			NV2TNY6JV7mRIwyj85Z9Twn/xh7xxi4Bj9qkupUfdTU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -1094,7 +1094,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RWD4S9uHGPfRyRQHPe+yzH0lOOQt1FOT5IbjKQjF72s=
+			Pqbih8TqKXoBgREbuZpkdJ3XriF2UDsJU1IwaYe7jPk=
 			</data>
 		</dict>
 		<key>PrivateHeaders/ALScanFeedback.h</key>
@@ -1185,7 +1185,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lh5DTjTL+WV2pM7GEgd+6uRUgSaFbhwI+Z4gmP9QuRc=
+			yTexRdRSLAAohratQz8+vc543jlTON4D1YJZ00pBnzo=
 			</data>
 		</dict>
 		<key>PrivateHeaders/ALTranslationHelper.h</key>
