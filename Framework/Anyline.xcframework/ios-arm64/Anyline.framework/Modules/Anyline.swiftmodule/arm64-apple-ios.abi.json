@@ -1447,56 +1447,56 @@
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "BooleanLiteral",
-      "offset": 1413,
+      "offset": 1401,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 1643,
+      "offset": 1631,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2047,
+      "offset": 2035,
       "length": 12,
       "value": "\"UIFeedback\""
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 3137,
+      "offset": 3125,
       "length": 61,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 3167,
+      "offset": 3155,
       "length": 1,
       "value": "\" [\""
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 3188,
+      "offset": 3176,
       "length": 1,
       "value": "\"] \""
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 3197,
+      "offset": 3185,
       "length": 23,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/maclab\/builds\/vmvZfDExS\/0\/anylinecom\/mobile\/sdks\/anyline-mobile-sdk-ios\/Anyline\/Platform\/CustomUIFeedback\/ALUIFeedbackLogger.swift",
       "kind": "StringLiteral",
-      "offset": 3219,
+      "offset": 3207,
       "length": 3,
       "value": "\";\""
     }
