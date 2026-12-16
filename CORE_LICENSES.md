@@ -3,8 +3,7 @@
 The Anyline Mobile SDK includes the third-party open-source components listed below,
 each licensed under the terms reproduced here.
 
-<!-- GENERATED FILE - do not edit by hand. Produced by generate_third_party_notices.py
-     from the licenses AnylineCore collects at build time. -->
+<!-- Generated at build time; do not edit by hand. -->
 
 ## Components
 
